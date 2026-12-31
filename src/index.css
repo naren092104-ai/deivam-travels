@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-tamil: "Noto Serif Tamil", "Cormorant Garamond", serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-obsidian: #0A0908;
+  --color-obsidian-soft: #11100E;
+  --color-charcoal: #1A1816;
+  --color-charcoal-light: #262320;
+  --color-champagne: #D4B47A;
+  --color-champagne-bright: #E8D2A6;
+  --color-champagne-deep: #9E7F47;
+  --color-ivory: #F5F1EA;
+  --color-ivory-soft: #ECE6DC;
+  --color-ivory-muted: #B9B0A2;
+  --color-ink: #1A1714;
+  --color-ink-muted: #5C544B;
+}
+
+@layer base {
+  html {
+    background-color: #0A0908;
+    color: #F5F1EA;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #0A0908;
+    color: #F5F1EA;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: rgba(212, 180, 122, 0.28);
+    color: #F5F1EA;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-tamil {
+  font-family: var(--font-tamil);
+}
+
+.font-mono-nums {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Restrained architectural champagne hairline */
+.champagne-rule {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 180, 122, 0.45) 50%,
+    transparent 100%
+  );
+}
+
+/* Ultra-subtle film grain overlay for editorial photographic richness */
+.grain-overlay {
+  background-image: radial-gradient(rgba(245, 241, 234, 0.04) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+/* Dark custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0908;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 180, 122, 0.28);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 180, 122, 0.5);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

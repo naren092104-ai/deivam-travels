@@ -1,0 +1,6 @@
+{
+  "name": "Sri Deivam Travels",
+  "description": "Premium travel agency and tourist fleet services by S. Vinothkumar DME in Vennathur, Rasipuram, Tamil Nadu. Immersive 3D vehicle showcase and instant WhatsApp enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
